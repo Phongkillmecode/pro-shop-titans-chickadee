@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Shop Titans · Updated 2026-12-31 · Shared under the MIT License*
+*Shop Titans · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-31 -->
+<!-- last reviewed 2027-01-01 -->
